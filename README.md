@@ -4,7 +4,7 @@ Nama: Rut Adelweis SITUMEANG
 
 NIM: 2605112120
 
-Kelas: (isi kelasmu)
+Kelas: ISI-KELASMU
 
 ## Deskripsi
 
