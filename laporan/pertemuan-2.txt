@@ -1,0 +1,1 @@
+Pertemuan 2: membuat repository, commit, dan push ke GitHub.
